@@ -88,40 +88,40 @@
     <g class="row r1">
       <rect x="28" y="86" width="74" height="22" fill="none" stroke="#1c3a58" stroke-width="1.2"/>
       <text x="65" y="101" class="mono" font-size="9" letter-spacing="1.4" fill="#c54138" font-weight="700" text-anchor="middle">★ POSTED</text>
-      <text x="118" y="102" class="mono" font-size="11" fill="#1f1f1f">ba11287</text>
-      <text x="206" y="102" class="mono" font-size="11" fill="#1f1f1f">time-overlay: fix(export): add all-duration WebM …</text>
-      <text x="650" y="102" class="mono" font-size="10" fill="#1f1f1f" text-anchor="end">1 day</text>
+      <text x="118" y="102" class="mono" font-size="11" fill="#1f1f1f">5f685f7</text>
+      <text x="206" y="102" class="mono" font-size="11" fill="#1f1f1f">time-overlay: feat(guides): TikTok LIVE countdown…</text>
+      <text x="650" y="102" class="mono" font-size="10" fill="#1f1f1f" text-anchor="end">5 hours</text>
     </g>
 
     <g class="row r2">
       <rect x="28" y="118" width="74" height="22" fill="none" stroke="#1c3a58" stroke-width="1.2"/>
       <text x="65" y="133" class="mono" font-size="9" letter-spacing="1.4" fill="#c54138" font-weight="700" text-anchor="middle">★ POSTED</text>
-      <text x="118" y="134" class="mono" font-size="11" fill="#1f1f1f">22a97c5</text>
-      <text x="206" y="134" class="mono" font-size="11" fill="#1f1f1f">time-overlay: fix(export): close PR 53 review P2/…</text>
-      <text x="650" y="134" class="mono" font-size="10" fill="#1f1f1f" text-anchor="end">1 day</text>
+      <text x="118" y="134" class="mono" font-size="11" fill="#1f1f1f">e3b8fdf</text>
+      <text x="206" y="134" class="mono" font-size="11" fill="#1f1f1f">time-overlay: feat(guides): add Markdown mirrors …</text>
+      <text x="650" y="134" class="mono" font-size="10" fill="#1f1f1f" text-anchor="end">17 hours</text>
     </g>
 
     <g class="row r3">
       <rect x="28" y="150" width="74" height="22" fill="none" stroke="#1c3a58" stroke-width="1.2"/>
       <text x="65" y="165" class="mono" font-size="9" letter-spacing="1.4" fill="#c54138" font-weight="700" text-anchor="middle">★ POSTED</text>
-      <text x="118" y="166" class="mono" font-size="11" fill="#1f1f1f">c574f82</text>
-      <text x="206" y="166" class="mono" font-size="11" fill="#1f1f1f">time-overlay: fix(export): eliminate PNG worker m…</text>
-      <text x="650" y="166" class="mono" font-size="10" fill="#1f1f1f" text-anchor="end">1 day</text>
+      <text x="118" y="166" class="mono" font-size="11" fill="#1f1f1f">fa5ceb5</text>
+      <text x="206" y="166" class="mono" font-size="11" fill="#1f1f1f">time-overlay: fix(guides): TM-33 review fixes for…</text>
+      <text x="650" y="166" class="mono" font-size="10" fill="#1f1f1f" text-anchor="end">17 hours</text>
     </g>
 
     <g class="row r4">
       <rect x="28" y="182" width="74" height="22" fill="none" stroke="#1c3a58" stroke-width="1.2"/>
       <text x="65" y="197" class="mono" font-size="9" letter-spacing="1.4" fill="#c54138" font-weight="700" text-anchor="middle">★ POSTED</text>
-      <text x="118" y="198" class="mono" font-size="11" fill="#1f1f1f">efb174b</text>
-      <text x="206" y="198" class="mono" font-size="11" fill="#1f1f1f">time-overlay: docs(home): TM-15 gentler switch ch…</text>
-      <text x="650" y="198" class="mono" font-size="10" fill="#1f1f1f" text-anchor="end">1 day</text>
+      <text x="118" y="198" class="mono" font-size="11" fill="#1f1f1f">7f44a95</text>
+      <text x="206" y="198" class="mono" font-size="11" fill="#1f1f1f">time-overlay: docs(guides): say what was checked …</text>
+      <text x="650" y="198" class="mono" font-size="10" fill="#1f1f1f" text-anchor="end">18 hours</text>
     </g>
 
     <g class="row r5">
       <rect x="28" y="214" width="74" height="22" fill="none" stroke="#1c3a58" stroke-width="1.2"/>
       <text x="65" y="229" class="mono" font-size="9" letter-spacing="1.4" fill="#c54138" font-weight="700" text-anchor="middle">★ POSTED</text>
-      <text x="118" y="230" class="mono" font-size="11" fill="#1f1f1f">ac9a7c1</text>
-      <text x="206" y="230" class="mono" font-size="11" fill="#1f1f1f">time-overlay: feat(home): three use case entries …</text>
+      <text x="118" y="230" class="mono" font-size="11" fill="#1f1f1f">ba11287</text>
+      <text x="206" y="230" class="mono" font-size="11" fill="#1f1f1f">time-overlay: fix(export): add all-duration WebM …</text>
       <text x="650" y="230" class="mono" font-size="10" fill="#1f1f1f" text-anchor="end">2 days</text>
     </g>
     <!-- COMMITS:END -->
